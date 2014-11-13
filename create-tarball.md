@@ -61,8 +61,11 @@ files, makefile (the `Makefile.in` files should stay there) and also no
 files with results of running the example (e.g. .log, .txt,
 .ps). Otherwise these will be distributed in the tarball. The easiest
 thing to make sure this doesn't happen is to delete the whole
-'examples' directory and to restore it from git using `git reset
---hard -- examples` assuming there are no other changes.
+'examples' directory and to restore it from git:
+```bash
+rm -rf examples/
+git reset --hard HEAD -- examples
+```
 
 Check that no useless files are included with
 
