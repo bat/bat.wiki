@@ -1,5 +1,7 @@
 * On web server, navigate to the `pages` directory, and check `releases.php`
 * upload tarball to `source`
 * change permission as
-    chmod g+w BAT-0.9.4rc2.tar.gz
-    chgrp BAT BAT-0.9.4rc2.tar.gz 
+```bash
+chmod g+w BAT-0.9.4rc2.tar.gz
+chgrp BAT BAT-0.9.4rc2.tar.gz 
+```
