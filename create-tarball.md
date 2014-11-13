@@ -35,9 +35,10 @@ following files:
 configure.ac
 README.md
 INSTALL.md
+doc/releasenotes.md
 
 When making the version for the public release also provide new release notes
-(file doc/releasenotes.md).
+in doc/releasenotes.md.
 
 Create the tarball
 -------------------
