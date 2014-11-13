@@ -1,4 +1,7 @@
+New
+===
 
+Open `home.php`, add a news item, and potentially comment out older items.
 
 
 Old
