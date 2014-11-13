@@ -46,10 +46,6 @@ described above. To make the release tarball, run
 which will create directory BAT-x.x where x.x is the version number. All needed
 files will be copied into it and then the directory will be compressed (.tar.gz).
 
-Check that no useless files are included with
-
-    tar taf BAT-x.x.tar.gz
-
 Important
 -------------
 
@@ -63,4 +59,6 @@ thing to make sure this doesn't happen is to delete the whole
 'examples' directory and to restore it from git using `git reset
 --hard -- examples` assuming there are no other changes.
 
+Check that no useless files are included with
 
+    tar taf BAT-x.x.tar.gz
