@@ -1,0 +1,1 @@
+* On web server, navigate to the `pages` directory, and check `releases.php`
