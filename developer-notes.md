@@ -28,7 +28,7 @@ Preparing tarball for the release
 ---------------------------------
 
 Only raise the version number just before making the tarball to be distributed
-outside the comunity of developers. The version number has to be changed in the
+outside the community of developers. The version number has to be changed in the
 following files:
 
 configure.ac
@@ -41,10 +41,14 @@ When making the version for the public release also provide new release notes
 The changes in the configure.ac only take effect after running autogen.sh script
 described above. To make the release tarball, run
 
-make dist
+    make distcheck
 
-which will create directory BAT-x.x where x.x is the vesion number. All needed
+which will create directory BAT-x.x where x.x is the version number. All needed
 files will be copied into it and then the directory will be compressed (.tar.gz).
+
+Check that no useless files are included with
+
+    tar taf BAT-x.x.tar.gz
 
 Important
 -------------
