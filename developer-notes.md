@@ -24,8 +24,8 @@ from the git repository is:
 5. Run `make check` for some unit tests. In case threads are enabled,
    `OMP_NUM_THREADS=1 make check` will be much faster.
 
-Preparing tarball for the release
----------------------------------
+Update the version
+-------------------
 
 Only raise the version number just before making the tarball to be distributed
 outside the community of developers. The version number has to be changed in the
@@ -37,6 +37,9 @@ INSTALL.md
 
 When making the version for the public release also provide new release notes
 (file doc/releasenotes.md).
+
+Create the tarball
+-------------------
 
 The changes in the configure.ac only take effect after running autogen.sh script
 described above. To make the release tarball, run
