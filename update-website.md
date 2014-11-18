@@ -4,7 +4,6 @@ New
 * Open `home.php`, add a news item, and potentially comment out older items
 * send out an email to registered users in `email.list`
 
-
 Old
 ===
 
