@@ -17,4 +17,4 @@ cd benchmarks/PerfTestSuite
 make
 ./runTestSuite
 ```
-Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine.
+Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. Afterwards, look at `results.html` in your webbrowser. Anything beyond `acceptable`? Zip up the files with `make web`, then you can copy it to a web server, unpack, and you have a static page with all the results.
