@@ -10,4 +10,11 @@ cd ./advanced/polynomialfit/ && root -b -q CreateData.C && ./asymmErrorsFitterEx
 cd ../advancedGraphFitter/ && root -b -q graphFitterAdvancedExample.C
 ```
 The last example is the example from the paper on BAT http://arxiv.org/abs/0808.2552, and also used in the p value paper http://arxiv.org/abs/1011.1674.
-1. Run the MCMC unit tests.
+
+Finally, run the MCMC unit tests. Note that it uses the installed version of BAT.
+```bash
+cd benchmarks/PerfTestSuite
+make
+./runTestSuite
+```
+Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine.
