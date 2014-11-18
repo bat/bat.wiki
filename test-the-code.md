@@ -2,9 +2,12 @@
 1. Enable all extra packages; e.g., `./configure --disable-static --enable-debug --with-cuba --enable-roostats`
 1. `make distcheck` runs the unit tests, and make sure all the files needed to build are in the tarball. Some unit tests are run only if extra packages are enabled!
 1. Now `make clean`, configure for speed (without `--enable-debug`), and `make && make install``
-1. Build all examples: 
-   ```bash
-   cd examples/
-   make
-   ```
+1. Build all examples: ``cd examples/ && make``
+1. Run a select few, we want to cover simple marginalization, mcmc, integration, some root macros. Always look at the console output and the pdf files.
+```bash
+./basic/poisson/runPoissonCounting
+cd ./advanced/polynomialfit/ && root -b -q CreateData.C && ./asymmErrorsFitterExample
+cd ../advancedGraphFitter/ && root -b -q graphFitterAdvancedExample.C
+```
+The last example is the example from the paper on BAT http://arxiv.org/abs/0808.2552, and also used in the p value paper http://arxiv.org/abs/1011.1674.
 1. Run the MCMC unit tests.
