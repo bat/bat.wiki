@@ -17,5 +17,13 @@ cd benchmarks/PerfTestSuite
 make
 ./runTestSuite
 ```
-Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. Afterwards, look at `results.html` in your webbrowser. Anything beyond `acceptable`? 
-Zip up the files with `make web`, then you can copy it to a web server, create a new directory, unpack, and you have a static page with all the results.
+Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. 
+
+Afterwards, look at `results.html` in your webbrowser. Anything beyond `acceptable`? 
+
+Zip up the files with `make web`, then you can copy it to the BAT web page, create a new subdirectory like `0.9.4` for the release in `perfSuite`, move the tarball, unpack, and you have a static page with all the results. Change the permissions of the directory
+```bash
+chmod g+rw 0.9.4
+chmod o+rx 0.9.4
+```
+and make sure every file belongs to the `BAT` group.
