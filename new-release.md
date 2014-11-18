@@ -1,4 +1,4 @@
-1. [[Test the code|test-code]]
+1. [[Test the code|test-the-code]]
 1. [[Creating the tarball|create-tarball]]
 1. [[Publish on github|publish-on-github]]
 1. [[Update website|update-website]]
