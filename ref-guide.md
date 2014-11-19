@@ -1,1 +1,5 @@
 * go to `doc`, run doxygen
+* create tar ball `tar -xzf html-0.9.4.tgz html/`
+* move it to `docs/refman` on the server
+* unpack `tar xafv html-0.9.4.tgz`
+* change ownership `bash ../../chmodbat.sh html-0.9.4.tgz`, `bash ../../chmodbat.sh html-0.9.4/`
