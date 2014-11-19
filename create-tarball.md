@@ -31,12 +31,13 @@ Update the version
 Only raise the version number just before making the tarball to be distributed
 outside the community of developers. The version number has to be changed in the
 following files:
-
+```
 configure.ac
 README.md
 INSTALL.md
 doc/releasenotes.md
-
+doc/Doxyfile
+```
 When making the version for the public release also provide new release notes
 in doc/releasenotes.md.
 
