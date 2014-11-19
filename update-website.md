@@ -4,7 +4,7 @@ New
 * Open `home.php`, add a news item, and potentially comment out older items
 * send out an email to registered users in `email.list`
 * in `pages/release-list.php`: update latest version, and add new array as for 0.9.4
-* upload latest manual and quick start guide, check `docs.php`
+* upload latest manual and quick start guide, check `docs.php`. Rename current file to previous version in `docs`
 
 
 Old
