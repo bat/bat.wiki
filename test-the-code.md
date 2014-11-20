@@ -26,4 +26,4 @@ Zip up the files with `make web`, then you can copy it to the BAT web page, crea
 chmod g+rw 0.9.4
 chmod o+rx 0.9.4
 ```
-and make sure every file is writable by the `BAT` group `chmod g+w *`
+and make sure every file inside is writable by the `BAT` group `chmod g+w *`
