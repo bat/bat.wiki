@@ -1,3 +1,5 @@
+All applies to https://www.mppmu.mpg.de/bat/. Changes require an account at the mpp.
+
 New
 ===
 
