@@ -17,7 +17,7 @@ cd benchmarks/PerfTestSuite
 make
 time ./runTestSuite
 ```
-Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. To test the output etc, use `kCoarse`, that runs in 30s.
+Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. To test the output etc, use `kCoarse`, that runs in 30s. Afterward `make resclean` to remove old plots.
 
 Afterwards, look at `results.html` in your webbrowser. Anything beyond `acceptable`? 
 
