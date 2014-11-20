@@ -15,9 +15,9 @@ Finally, run the MCMC unit tests. Note that it uses the installed version of BAT
 ```bash
 cd benchmarks/PerfTestSuite
 make
-./runTestSuite
+time ./runTestSuite
 ```
-Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. 
+Be prepared for a lot of plots and output files. Set the precision inside `runTestSuite.cxx`: `kDetail` takes a good half an hour on a fast single-core machine. To test the output etc, use `kCoarse`, that runs in 30s.
 
 Afterwards, look at `results.html` in your webbrowser. Anything beyond `acceptable`? 
 
