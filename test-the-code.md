@@ -1,3 +1,6 @@
+unit tests
+==========
+
 1. `./configure --enable-debug` to see more warnings. Eliminate any that come up. Note this only applies to one compiler. Another compiler might still show other warnings.
 1. Enable all extra packages; e.g., `./configure --disable-static --enable-debug --with-cuba --enable-roostats`
 1. `make distcheck` runs the unit tests, and make sure all the files needed to build are in the tarball. Some unit tests are run only if extra packages are enabled!
@@ -11,7 +14,10 @@ cd ../advancedGraphFitter/ && root -b -q graphFitterAdvancedExample.C
 ```
 The last example is the example from the paper on BAT http://arxiv.org/abs/0808.2552, and also used in the p value paper http://arxiv.org/abs/1011.1674.
 
-Finally, run the MCMC unit tests. Note that it uses the installed version of BAT.
+Performance test suite
+======================
+
+Finally, run the MCMC tests. Note that it uses the installed version of BAT.
 ```bash
 cd benchmarks/PerfTestSuite
 make
