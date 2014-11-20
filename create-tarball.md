@@ -34,12 +34,14 @@ following files:
 ```
 configure.ac
 README.md
-INSTALL.md
+doc/quickstart/quickstart.tex
 doc/releasenotes.md
 doc/Doxyfile
 ```
+Check for occurences of the version string using `grep` or `ack-grep`.
+
 When making the version for the public release also provide new release notes
-in doc/releasenotes.md.
+in doc/releasenotes.md. They can be copied over to the release on github later.
 
 Create the tarball
 -------------------
