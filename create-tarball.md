@@ -33,7 +33,6 @@ outside the community of developers. The version number has to be changed in the
 following files:
 ```
 configure.ac
-README.md
 doc/quickstart/quickstart.tex
 doc/releasenotes.md
 doc/Doxyfile
@@ -42,17 +41,6 @@ Check for occurences of the version string using `grep` or `ack-grep`.
 
 When making the version for the public release also provide new release notes
 in doc/releasenotes.md. They can be copied over to the release on github later.
-
-Create the tarball
--------------------
-
-The changes in the configure.ac only take effect after running autogen.sh script
-described above. To make the release tarball, run
-
-    make distcheck
-
-which will create directory BAT-x.x where x.x is the version number. All needed
-files will be copied into it and then the directory will be compressed (.tar.gz).
 
 Important
 -------------
@@ -67,8 +55,20 @@ files with results of running the example (e.g. .log, .txt,
 1. `rm -rf examples && git checkout HEAD -- examples`,
 2. or do a fresh clone into say `/tmp` 
 
-then create the tarball
+Create the tarball
+-------------------
+
+The changes in the configure.ac only take effect after running autogen.sh script
+described above. To make the release tarball, run
+
+    make distcheck
+
+which will create directory BAT-x.x where x.x is the version number. All needed
+files will be copied into it and then the directory will be compressed (.tar.gz).
 
 Check that no useless files are included with
 
     tar taf BAT-x.x.tar.gz
+
+File size is 1.2 MB for 0.9.4
+
