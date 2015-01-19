@@ -63,8 +63,11 @@ that none of the examples' directories contains object or executable
 files, makefile (the `Makefile.in` files should stay there) and also no
 files with results of running the example (e.g. .log, .txt,
 .ps). Otherwise these will be distributed in the tarball. Two ways to make sure this doesn't happen is to commit all changes, then
-1) do a fresh clone into say `/tmp` and then create the tarball
-2) `rm -rf examples && git checkout HEAD -- examples`
+
+1. `rm -rf examples && git checkout HEAD -- examples`,
+2. or do a fresh clone into say `/tmp` 
+
+then create the tarball
 
 Check that no useless files are included with
 
