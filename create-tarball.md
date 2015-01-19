@@ -25,6 +25,11 @@ from the git repository is:
 5. Run `make check` for some unit tests. In case threads are enabled,
    `OMP_NUM_THREADS=1 make check` will be much faster.
 
+Release notes
+-------------
+
+Edit `doc/releasenotes.md`
+
 Update the version
 -------------------
 
