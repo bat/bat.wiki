@@ -13,9 +13,10 @@ All applies to https://www.mppmu.mpg.de/bat/. Changes require an account at the 
 email announcement
 ------------------
 
-* open `email.list` in spreadsheet
-* copy first column with mail adresses
-* copy into BCC
-* send also to bat email address
+* open `email.list` in spreadsheet application
+* copy first column with mail addresses
+* open new email in thunderbird
+* paste addresses into BCC
+* send to bat email address
 * set `reply-to` to bat email address
 * wait for bounces from old mail address, remove them from `email.list`, add them to `email.list.removed`
