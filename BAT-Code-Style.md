@@ -26,5 +26,5 @@
 * For further code formatting, use
 
   ```sh
-  $ astyle --options=tools/astylerc --recursive "*.cxx" "*.h" "*.C"
+  astyle --options=tools/astylerc --recursive "*.cxx" "*.h" "*.C"
   ```
