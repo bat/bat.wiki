@@ -22,3 +22,9 @@
 * No trailing whitespace at the end of a line
 
 * Every file ends with a single newline.
+
+* For further code formatting, use
+
+  ```sh
+  # astyle --options=tools/astylerc --recursive "*.cxx" "*.h" "*.C"
+  ```
