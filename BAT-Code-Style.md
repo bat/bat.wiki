@@ -1,3 +1,4 @@
+* prefer `const TYPE&` over `TYPE const&`. Same for `const*`
 * No spaces around `->`, write `pointer->function()`
 
 * Commas go on the end of the line, e.g.
