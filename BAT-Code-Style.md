@@ -1,3 +1,28 @@
+Automatic formatting with astyle
+====================
+
+Manual invokation
+-----------------
+
+Install `astyle`, then run
+```sh
+make format
+```
+to automatically apply some rules and guide lines. However, `astyle` is not perfect, so please read on for things to remember while coding.
+
+Pre-commit hook
+---------------
+
+This is a client-side hook, so every time you make a new clone of the repo, the following steps have to be repeated.
+```sh
+cd .git/hooks/
+ln -s ../../tools/pre-commit-hook.sh pre-commit
+```
+From now on, every commit that changes a `C++` source file is rejected if `astyle` applied to that file induces a reformatting. To make life easy, grow a habit of running `make format` before you commit.
+
+Style rules
+===========
+
 * prefer `const TYPE&` over `TYPE const&`. Same for `const*`
 * No spaces around `->`, write `pointer->function()`
 
@@ -24,8 +49,4 @@
 
 * Every file ends with a single newline.
 
-* For further code formatting, use
 
-  ```sh
-  astyle --options=tools/astylerc --recursive "*.cxx" "*.h" "*.C"
-  ```
