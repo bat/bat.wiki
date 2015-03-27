@@ -8,7 +8,7 @@ Install `astyle`, then run
 ```sh
 make format
 ```
-to automatically apply some rules and guide lines. However, `astyle` is not perfect, so please read on for things to remember while coding.
+to automatically apply some rules and guide lines. However, `astyle` is not perfect, so please read on for rules to remember while coding.
 
 Pre-commit hook
 ---------------
