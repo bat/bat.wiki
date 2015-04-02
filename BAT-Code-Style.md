@@ -18,7 +18,7 @@ This is a client-side hook, so every time you make a new clone of the repo, the 
 cd .git/hooks/
 ln -s ../../tools/pre-commit-hook.sh pre-commit
 ```
-From now on, every commit that changes a `C++` source file is rejected if `astyle` applied to that file induces a reformatting. To make life easy, grow a habit of running `make format` before you commit.
+From now on, every commit that changes a `C++` source file is rejected if `astyle` applied to that file induces a reformatting. To make life easy, grow a habit of running `make format` before you commit. Never forget to review your changes before you commit.
 
 Style rules
 ===========
