@@ -4,7 +4,7 @@ Automatic formatting with astyle
 Manual invokation
 -----------------
 
-Install `astyle` >= 2.5, then run
+Install [`astyle`](http://sourceforge.net/projects/astyle/files/) >= 2.5, then run
 ```sh
 make format
 ```
