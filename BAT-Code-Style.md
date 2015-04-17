@@ -49,4 +49,14 @@ Style rules
 
 * Every file ends with a single newline.
 
+* One space after `if`, `for`, `while` etc. 
+
+ ```cpp
+ if (x > 0)
+ ```
+
+* No whitespace after `(`, `{`, `[`, `<` and before `)`, `}`, `]`, `>`, except to structure deeply nested expression:
+```cpp
+bar(foo( ((a || b) && c) && (d || e) ))
+```
 
