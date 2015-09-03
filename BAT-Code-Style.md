@@ -59,4 +59,5 @@ Style rules
 ```cpp
 bar(foo( ((a || b) && c) && (d || e) ))
 ```
+* Use `&&` and `||` rather than `and`, `or`
 
