@@ -2,4 +2,4 @@
 
 [[Feature branches|feature-branches]]
 
-[[Code style|code-style]]
+[[Code style|BAT-Code-Style]]
