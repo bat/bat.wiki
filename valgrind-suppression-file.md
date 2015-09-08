@@ -1,6 +1,6 @@
+I followed these instructions https://wiki.wxwidgets.org/Valgrind_Suppression_File_Howto
+to create the rules. Unfortunately it takes some thinking to find patterns.
 ```
-# I followed these instructions https://wiki.wxwidgets.org/Valgrind_Suppression_File_Howto
-# to create the rules
 {
     <TPad::SaveAs>
     Memcheck:Cond
