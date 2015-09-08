@@ -6,7 +6,7 @@ It is useful to inspect the log with a GUI, for example with `alleyoop`. For it 
 
     alleyoop -R ~/workspace/bat
 
-where `bat` is the top source directory. I started to add more suppression rules to those that ROOT ships by default and put them here. Save them in a file `more-rules.supp` and use them like above 
+where `bat` is the top source directory. I started to add more suppression rules to those that ROOT ships by default and put them [[here|valgrind-suppression-file]]. Save them in a file `more-rules.supp` and use them like above 
 
     valgrind --suppressions=$ROOTSYS/etc/valgrind-root.supp --suppressions=more-rules.supp --log-file=valgrind.log ./runTestSuite
 
