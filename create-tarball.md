@@ -44,7 +44,7 @@ doc/Doxyfile
 ```
 Check for occurences of the version string using `grep` or `ack-grep`.
 
-Also synchronize the version of the library in `Makefile.am` in `src, models/base, models/mtf` with the setting in `configure.ac`. Yes, that's not what libtool intends but it seems everyone is doing it wrong. Very convincing!
+Also update the version of the library in `Makefile.am` in `src, models/base, models/mtf`, don't blindly synchronize with with the setting in `configure.ac`; the numbers have a different meaning.
     
 
 When making the version for the public release also provide new release notes
