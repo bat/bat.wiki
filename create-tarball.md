@@ -63,12 +63,12 @@ files with results of running the example (e.g. .log, .txt,
 Create the tarball
 -------------------
 
-The changes in the configure.ac only take effect after running autogen.sh script
+The changes in the `configure.ac` only take effect after running `autogen.sh` script
 described above. To make the release tarball, run
 
     make distcheck
 
-which will create directory BAT-x.x where x.x is the version number. All needed
+which will create directory `BAT-x.x` where x.x is the version number. All needed
 files will be copied into it and then the directory will be compressed (.tar.gz).
 
 Check that no useless files are included with
