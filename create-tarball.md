@@ -44,8 +44,11 @@ doc/Doxyfile
 ```
 Check for occurences of the version string using `grep` or `ack-grep`.
 
+Also synchronize the version of the library in `Makefile.am` in `src, models/base, models/mtf` with the setting in `configure.ac`. Yes, that's not what libtool intends but it seems everyone is doing it wrong. Very convincing!
+    
+
 When making the version for the public release also provide new release notes
-in doc/releasenotes.md. They can be copied over to the release on github later.
+in `doc/releasenotes.md`. They can be copied over to the release on github later.
 
 Important
 -------------
