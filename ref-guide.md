@@ -1,5 +1,5 @@
 * go to `doc`, run `doxygen`
-* create tar ball `tar -xzf html-0.9.4.tgz ref-guide/`
+* create tar ball `tar -czf html-0.9.4.tgz ref-guide/`
 * move it to `docs/refman` on the server
 * unpack `tar xafv html-0.9.4.tgz`
 * `mv html html-0.9.4`
