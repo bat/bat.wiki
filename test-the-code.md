@@ -1,7 +1,7 @@
 unit tests and examples
 ==========
 
-1. `./configure --enable-debug` to see more warnings. Eliminate anything that comes up. Note this only applies to one compiler. Another compiler might still show other warnings. clang shows more warnings than gcc, try both!
+1. `./configure --enable-debug` to see more warnings. Eliminate anything that comes up. Note this only applies to one compiler. Another compiler might still show other warnings. clang shows more warnings than gcc, try both! Use ^./configure CXX=clang++-3.8`
 1. Enable all extra packages; e.g., `./configure --disable-static --enable-debug --with-cuba=download --enable-roostats --enable-parallel`
 1. `make distcheck` runs the unit tests and examples, and make sure all the files needed to build are in the tarball. Some unit tests are run only if extra packages are enabled!
 1. check the plots of the examples after `make check`. The `examples/advanced/advancedGraphFitter/` example is from the paper on BAT http://arxiv.org/abs/0808.2552, and also used in the p value paper http://arxiv.org/abs/1011.1674, so we can compare the plots.
