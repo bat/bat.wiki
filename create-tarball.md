@@ -13,7 +13,7 @@ from the git repository is:
 
 2. Run `./configure`
    It will prepare the compilation based on the system setup.
-   See `./configure --help` for configuration options
+   See `./configure --help` for configuration options. Don't do that in out-of-source builds!
 
 3. Run `make` to compile BAT
 
