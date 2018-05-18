@@ -71,7 +71,7 @@ described above. To make the release tarball, run
 
     make distcheck
 
-which will create directory `BAT-x.x` where x.x is the version number. All needed
+for a build **in the source directory**. It will fail for out-of-source build. A successful `distcheck`  will create directory `BAT-x.x` where x.x is the version number. All needed
 files will be copied into it and then the directory will be compressed (.tar.gz).
 
 Check that no useless files are included with
